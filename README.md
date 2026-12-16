@@ -1,4 +1,4 @@
-# EN
+# [EN]
 # ProfileCustomize
 
 A Vencord plugin for customizing your profile: name styling, avatars, banners, and animated avatar borders.
@@ -17,7 +17,7 @@ If you have built Vencord from source outside of your user directory, navigate t
 
 Run `update.bat` from the `Vencord\src\userplugins\ProfileCustomize` folder, then restart Discord.
 
-# RU
+# [RU]
 # ProfileCustomize
 
 Плагин для Vencord: стиль имени, аватар, баннер и анимированные рамки аватара.
