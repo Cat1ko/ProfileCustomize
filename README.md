@@ -1,3 +1,23 @@
+# EN
+# ProfileCustomize
+
+A Vencord plugin for customizing your profile: name styling, avatars, banners, and animated avatar borders.
+These customizations are visible only to other users who also have this plugin installed.
+
+## Installation (Windows)
+
+1. Install [Git](https://git-scm.com/downloads) and [Node.js LTS](https://nodejs.org).
+2. Locate the `install.bat` file in this repository and download it (click the "Download raw file" button).
+3. Run the file and follow the on-screen prompts.
+4. Restart Discord, then go to Settings → Vencord → Plugins and enable ProfileCustomize.
+
+If you have built Vencord from source outside of your user directory, navigate to `src/userplugins`, run `git clone <repository URL>`, and then execute `pnpm build`.
+
+## Updating
+
+Run `update.bat` from the `Vencord\src\userplugins\ProfileCustomize` folder, then restart Discord.
+
+# RU
 # ProfileCustomize
 
 Плагин для Vencord: стиль имени, аватар, баннер и анимированные рамки аватара.
