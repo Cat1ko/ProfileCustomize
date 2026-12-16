@@ -2,7 +2,7 @@
 cd /d "%~dp0"
 git pull || goto fail
 cd ..\..\..
-git pull || goto fail
+if exist ".git" git pull || goto fail
 call pnpm install || goto fail
 call pnpm build || goto fail
 echo Updated! Restart Discord.

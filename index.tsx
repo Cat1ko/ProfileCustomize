@@ -296,7 +296,7 @@ async function warnIfBlocked(link: string) {
         if (!await VencordNative.csp.isDomainAllowed(link, ["img-src"]))
             showToast({ text: tr("Если картинка не появилась, сайт заблокирован. Используйте catbox, imgur или файл", "If the image is missing, the site is blocked. Use catbox, imgur or a file", "Якщо картинка не з’явилася, сайт заблоковано. Використайте catbox, imgur або файл"), variant: "critical" });
     } catch (e) {
-        console.error("[MyProfile]", e);
+        console.error("[ProfileCustomize]", e);
     }
 }
 
@@ -399,7 +399,7 @@ async function sendCode() {
 let queue: Promise<void> = Promise.resolve();
 function publish() {
     queue = queue.then(sendCode).catch(e => {
-        console.error("[MyProfile]", e);
+        console.error("[ProfileCustomize]", e);
         showToast({ text: tr("Не удалось обновить «О себе», попробуйте позже", "Could not update About Me, try later", "Не вдалося оновити «Про себе», спробуйте пізніше"), variant: "critical" });
     });
 }
@@ -666,7 +666,7 @@ function EditModal({ kind, modalProps }: { kind: Kind; modalProps: RenderModalPr
             UserStore.emitChange();
             publish();
         } catch (e) {
-            console.error("[MyProfile]", e);
+            console.error("[ProfileCustomize]", e);
             showToast({ text: tr("Не удалось применить", "Could not apply", "Не вдалося застосувати") + `: ${e}`, variant: "critical" });
             return;
         }
@@ -840,9 +840,9 @@ function EditorSection() {
 }
 
 export default definePlugin({
-    name: "MyProfile",
+    name: "ProfileCustomize",
     description: "Свой аватар, баннер, обводка, стиль имени и цвета профиля (друзья с этим плагином тоже видят: код сам дописывается в «О себе»)",
-    authors: [{ name: "you", id: 0n }],
+    authors: [{ name: "Cat1ko", id: 0n }],
     settings,
 
 
